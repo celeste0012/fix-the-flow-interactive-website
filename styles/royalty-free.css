@@ -1,0 +1,48 @@
+header > a {
+    opacity: 0;
+    &:focus {
+        opacity: 1;
+    }
+}
+
+header {
+    @media (prefers-color-scheme: dark) {
+        img {
+            filter: invert(1);
+        }
+    }
+}
+
+h1, h2, p {
+        @media (prefers-color-scheme: dark) {
+        line-height: 1.6;
+    }
+}
+
+.cco-universal {
+    font-size: large;
+}
+
+p > span {
+    font-weight: bold;
+    font-size: 17px;
+
+    span {
+        font-style: italic;
+    }
+}
+
+li {
+    margin-bottom: 1rem;
+    max-width: 660px;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+p {
+    max-width: 660px;
+}
