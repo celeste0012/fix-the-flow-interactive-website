@@ -185,14 +185,12 @@ html:has([value="papier"]:checked):has([value="personage"]:checked):has([value="
         grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
     }
 
-    li>a>img {
-        width: 100%;
-        height: 100%;
-    }
+    li > a {
+        text-decoration: none;
+        text-align: center;
 
-    @media (prefers-color-scheme: dark) {
-        img {
-            filter: invert(1);
+        &:hover {
+            text-decoration: underline;
         }
     }
 }
