@@ -83,6 +83,8 @@ header {
     background-color: var(--bg-0);
     padding-top: 3px;
     z-index: 5;
+    display: flex;
+    flex-wrap: wrap;
 
     .filter {
         margin-top: 5px;
