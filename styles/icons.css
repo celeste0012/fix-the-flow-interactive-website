@@ -199,16 +199,4 @@ html:has([value="papier"]:checked):has([value="personage"]:checked):has([value="
 
 .icons_diapositive {
     color-scheme: dark;
-
-    img {
-        filter: invert(1)
-    }
-
-    @media (prefers-color-scheme: dark) {
-        color-scheme: light;
-
-        img {
-            filter: invert(0)
-        }
-    }
 }
