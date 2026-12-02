@@ -15,7 +15,7 @@ if (searchInput) {
     })
 }
 
-// 1. vind beide color inputs en de svg's + a's in de ul
+// 1. vind beide color inputs en de svg's + a's in de li's
 
 const iColor = document.querySelector(".icon-color")
 const iBack = document.querySelector(".icon-background")
@@ -38,6 +38,13 @@ iBack.select()
 function updateSvg(event) {
     svg.forEach((svg) => {
     svg.style.fill = event.target.value;
+  })
+    
+}
+
+function updateA(event) {
+    a.forEach((a) => {
+    a.style.background = event.target.value;
   })
     
 }
