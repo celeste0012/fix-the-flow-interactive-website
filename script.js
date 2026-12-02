@@ -15,8 +15,29 @@ if (searchInput) {
     })
 }
 
-// 1. vind bijde color inputs en de svg's + a's in de ul
+// 1. vind beide color inputs en de svg's + a's in de ul
+
+const iColor = document.querySelector(".icon-color")
+const iBack = document.querySelector(".icon-background")
+const svg = document.querySelectorAll("li a svg")
+const a = document.querySelectorAll("li a")
+const defaultColorIColor = "#000000"
+const defaultColorIBack = "#eeeeee"
+
+iColor.value = defaultColorIColor
+iBack.value = defaultColorIBack
 
 // 2. luister naar change bij inputs
 
+iColor.addEventListener("change" , updateSvg)
+iBack.addEventListener("change" , updateA)
+iColor.select()
+iBack.select()
 // 3. word de kleur waarnaar het veranderd is
+
+function updateSvg(event) {
+    svg.forEach((svg) => {
+    svg.style.fill = event.target.value;
+  })
+    
+}
