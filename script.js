@@ -17,7 +17,7 @@ if (searchInput) {
 
 // 1. vind beide color inputs en de svg's + a's in de li's
 
-const iColor = document.querySelector(".icon-color")
+const iColor = document.querySelector(".icon-color") // variable, iColor= variable name, .icon-color= variable value, = = operator, document.querySelector = function, ".icon-color" = parameter
 const iBack = document.querySelector(".icon-background")
 const svg = document.querySelectorAll("li a svg")
 const a = document.querySelectorAll("li a")
@@ -36,7 +36,7 @@ iBack.select()
 // 3. word de kleur waarnaar het veranderd is
 
 function updateSvg(event) {
-    svg.forEach((svg) => {
+    svg.forEach((svg) => {  // => = return
     svg.style.fill = event.target.value;
   })
     
