@@ -1,3 +1,4 @@
+// searchbar
 const searchInput = document.querySelector('.input-search');
 const items = document.querySelectorAll('.icons a img');
 
@@ -15,6 +16,7 @@ if (searchInput) {
     })
 }
 
+//input color
 // 1. vind beide color inputs en de svg's + a's in de li's
 
 const iColor = document.querySelector(".icon-color") // variable, iColor= variable name, .icon-color= variable value, = = operator, document.querySelector = function, ".icon-color" = parameter
@@ -49,3 +51,16 @@ function updateA(event) {
     
 }
 
+// download link
+
+// 1. vind alle buttons en links
+
+const downloadRegular = document.querySelector(".download-regular")
+const downloadLine = document.querySelector(".download-line")
+const downloadFill = document.querySelector(".download-fill")
+const downloadDiapositive = document.querySelector(".download-diapositive")
+
+const buttonRegular = document.querySelector("button.regular")
+const buttonLine = document.querySelector("button.line")
+const buttonFill = document.querySelector("button.fill")
+const buttonDiapositive = document.querySelector("button.diapositive")
