@@ -69,4 +69,11 @@ ul {
         grid-template-columns: 1fr 1fr 1fr 1fr;
         grid-template-rows: 1fr;
     }
+
+    li {
+        button {
+            display: block;
+            width: 100%;
+        }
+    }
 }
