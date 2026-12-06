@@ -47,11 +47,23 @@ h1 {
 }
 
 .download {
+    
     display: flex;
+    align-items: center;
+    display: none;
+
 
     svg {
         width: 30px;
     }
+}
+
+.default {
+    display: flex;
+}
+
+.visible {
+    display: flex;
 }
 
 ul {
