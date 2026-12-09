@@ -44,6 +44,13 @@ h1 {
 
 .go-together {
     display: flex;
+    justify-content: space-between;
+    width: 25%;
+}
+
+.copy {
+    border: var(--fg-0) solid 1px;
+    border-radius: 1em;
 }
 
 .download {
@@ -52,9 +59,27 @@ h1 {
     align-items: center;
     display: none;
 
+    border: var(--fg-0) solid 1px;
+    background-color: #E9E9ED;
+    padding-right: 2px;
+    border-radius: 1em;
+    padding-top: 0;
+    padding-bottom: 0;
+    transition-duration: var(--duration);
+    text-decoration-line: none;
 
     svg {
         width: 30px;
+    }
+
+    &:hover {
+        text-decoration-line: underline;
+        translate: 0 -2px;
+        background-color: #d0d0d7;
+    }
+
+    &:active {
+        background-color: #b1b1b9;
     }
 }
 
