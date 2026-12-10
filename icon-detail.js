@@ -8,7 +8,6 @@ const downloadFill = document.querySelector(".download-fill")
 const downloadDiapositive = document.querySelector(".download-diapositive")
 
 downloadRegular.classList.add("viewable")
-console.log(downloadRegular)
 
 const buttonRegular = document.querySelector("button.regular")
 const buttonLine = document.querySelector("button.line")

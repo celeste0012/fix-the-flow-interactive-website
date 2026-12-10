@@ -44,13 +44,23 @@ h1 {
 
 .go-together {
     display: flex;
-    justify-content: space-between;
-    width: 25%;
+    justify-content: space-around;
+    width: 75%;
+    flex-wrap: wrap;
+    min-height: max-content;
 }
 
 .copy {
     border: var(--fg-0) solid 1px;
     border-radius: 1em;
+    padding-top: 1px;
+    padding-bottom: 0;
+    padding-right: 2px;
+    padding-left: 2px;
+
+    svg {
+        width: 50px;
+    }
 }
 
 .download {
@@ -63,13 +73,11 @@ h1 {
     background-color: #E9E9ED;
     padding-right: 2px;
     border-radius: 1em;
-    padding-top: 0;
-    padding-bottom: 0;
     transition-duration: var(--duration);
     text-decoration-line: none;
 
     svg {
-        width: 30px;
+        width: 50px;
     }
 
     &:hover {
