@@ -115,6 +115,10 @@ ul {
         button {
             display: block;
             width: 100%;
+
+            &:focus {
+                background-color: var(--bg-2);
+            }
         }
     }
 }
