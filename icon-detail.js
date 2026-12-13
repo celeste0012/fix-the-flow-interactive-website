@@ -111,3 +111,32 @@ codeDiapositive.classList.add("viewable")
 
 
 // copy button, echte kopiëer functie
+
+// 2. add event listener
+copyRegular.addEventListener('click' , copyCodeRegular)
+copyLine.addEventListener('click' , copyCodeLine)
+copyFill.addEventListener('click' , copyCodeFill)
+copyDiapositve.addEventListener('click' , copyCodeDiapositive)
+
+//3. kopiëer de code
+
+function copyCodeRegular() {
+    navigator.clipboard.writeText(codeRegular.textContent)
+}
+
+// navigator: verwijst naar waar clipboard in zit
+// clipboard: de locatie waar het in komt, dit is waar alles wat je kopiëert in komt te staan
+// writeText(): schrijft de text die in de haakjes staat
+// textContent: de content van in dit geval de html element codeRegular
+
+function copyCodeLine() {
+    navigator.clipboard.writeText(codeLine.textContent)
+}
+
+function copyCodeFill() {
+    navigator.clipboard.writeText(codeFill.textContent)
+}
+
+function copyCodeDiapositive() {
+    navigator.clipboard.writeText(codeDiapositive.textContent)
+}
