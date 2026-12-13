@@ -51,6 +51,7 @@ h1 {
 }
 
 .copy {
+    display: none;
     border: var(--fg-0) solid 1px;
     border-radius: 1em;
     padding-top: 1px;
@@ -89,6 +90,10 @@ h1 {
     &:active {
         background-color: #b1b1b9;
     }
+}
+
+.code {
+    display: none;
 }
 
 .viewable {
