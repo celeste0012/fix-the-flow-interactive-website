@@ -140,3 +140,24 @@ function copyCodeFill() {
 function copyCodeDiapositive() {
     navigator.clipboard.writeText(codeDiapositive.textContent)
 }
+
+
+// onthouden van geklikte radiobutton
+
+const radioButtonsNu = sessionStorage.getItem('savedRadio')
+
+if (radioButtonsNu === 'regular') {
+    regularVisible()
+}
+
+if (radioButtonsNu === 'line') {
+    lineVisible()
+}
+
+if (radioButtonsNu === 'fill') {
+    fillVisible()
+}
+
+if (radioButtonsNu === 'diapositive') {
+    diapositiveVisible()
+}

@@ -51,3 +51,34 @@ function updateA(event) {
     
 }
 
+
+// onthouden van geklikte radio button
+
+const radioButtons = document.querySelector(".variant-filter")
+const radioLine = document.querySelector("input[value='line']")
+const radioFill = document.querySelector("input[value='fill']")
+const radioDiapositive = document.querySelector("input[value='diapositive']")
+
+radioButtons.addEventListener('change' , saveIt)
+
+function saveIt(event) {
+    sessionStorage.setItem('savedRadio' , event.target.value)
+}
+
+const radioButtonsNu = sessionStorage.getItem('savedRadio')
+
+console.log(radioButtonsNu)
+
+if (radioButtonsNu === 'line') {
+    radioLine.checked = true
+}
+
+if (radioButtonsNu === 'fill') {
+    radioFill.checked = true
+}
+
+if (radioButtonsNu === 'diapositive') {
+    radioDiapositive.checked = true
+}
+// sessionStorage: slaat het op totdat de browser gesloten wordt
+// setItem(): zegt hoe je wat je opslaat noemt tussen haakjes, in dit geval savedRadio, en wat hij opslaat, in dit geval event.target.value
