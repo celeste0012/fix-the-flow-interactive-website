@@ -56,6 +56,11 @@ codeRegular.classList.add("viewable")
 codeLine.classList.remove("viewable")
 codeFill.classList.remove("viewable")
 codeDiapositive.classList.remove("viewable")
+// de button highlight
+buttonRegular.classList.add("highlighted")
+buttonLine.classList.remove("highlighted")
+buttonFill.classList.remove("highlighted")
+buttonDiapositive.classList.remove("highlighted")
 }
 
 function lineVisible() {
@@ -73,6 +78,11 @@ codeRegular.classList.remove("viewable")
 codeLine.classList.add("viewable")
 codeFill.classList.remove("viewable")
 codeDiapositive.classList.remove("viewable")
+
+buttonRegular.classList.remove("highlighted")
+buttonLine.classList.add("highlighted")
+buttonFill.classList.remove("highlighted")
+buttonDiapositive.classList.remove("highlighted")
 }
 
 function fillVisible() {
@@ -90,6 +100,11 @@ codeRegular.classList.remove("viewable")
 codeLine.classList.remove("viewable")
 codeFill.classList.add("viewable")
 codeDiapositive.classList.remove("viewable")
+
+buttonRegular.classList.remove("highlighted")
+buttonLine.classList.remove("highlighted")
+buttonFill.classList.add("highlighted")
+buttonDiapositive.classList.remove("highlighted")
 }
 
 function diapositiveVisible() {
@@ -107,6 +122,11 @@ codeRegular.classList.remove("viewable")
 codeLine.classList.remove("viewable")
 codeFill.classList.remove("viewable")
 codeDiapositive.classList.add("viewable")
+
+buttonRegular.classList.remove("highlighted")
+buttonLine.classList.remove("highlighted")
+buttonFill.classList.remove("highlighted")
+buttonDiapositive.classList.add("highlighted")
 }
 
 

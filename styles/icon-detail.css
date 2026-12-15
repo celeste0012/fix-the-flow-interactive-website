@@ -100,6 +100,12 @@ h1 {
     display: flex;
 }   
 
+.highlighted {
+    svg {
+        border: var(--accent) 10px solid;
+    }
+}
+
 ul {
     list-style-type: "";
     padding-left: 0;
@@ -117,12 +123,15 @@ ul {
     }
 
     li {
+        display: flex;
+        flex-direction: column;
         button {
             display: block;
             width: 100%;
-
-            &:focus {
-                background-color: var(--bg-2);
+            height: 100%;
+            background-color: var(--bg-0);
+            svg {
+                border: var(--bg-2) 5px solid;
             }
         }
     }
