@@ -59,6 +59,11 @@ h1 {
     padding-right: 2px;
     padding-left: 2px;
 
+    &:hover {
+        text-decoration-line: underline;
+        translate: 0 -2px;
+    }
+
     svg {
         width: 50px;
     }
@@ -71,7 +76,7 @@ h1 {
     display: none;
 
     border: var(--fg-0) solid 1px;
-    background-color: #E9E9ED;
+    background-color: light-dark(#E9E9ED, #2b2a33);
     padding-right: 2px;
     border-radius: 1em;
     transition-duration: var(--duration);
@@ -84,11 +89,11 @@ h1 {
     &:hover {
         text-decoration-line: underline;
         translate: 0 -2px;
-        background-color: #d0d0d7;
+        background-color: light-dark(#d0d0d7, #52525e);
     }
 
     &:active {
-        background-color: #b1b1b9;
+        background-color: light-dark(#b1b1b9,  #5a5a65);
     }
 }
 
