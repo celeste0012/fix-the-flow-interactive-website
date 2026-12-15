@@ -83,12 +83,64 @@ header {
     background-color: var(--bg-0);
     padding-top: 3px;
     z-index: 5;
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: 1fr;
 
-    .filter {
-        margin-top: 5px;
+    form {
+        grid-column: 1/-1;
+        max-width: 1000px;
     }
+
+    .variant-filter {
+        margin-bottom: 8px;
+    }
+
+    .thema {
+        margin-bottom: 8px;
+    }
+
+    details {
+
+        margin-bottom: 8px;
+
+        summary {
+            color: light-dark(white, black);
+            background-color: var(--fg-2);
+            padding-left: 1vw;
+        }
+
+
+        fieldset {
+            width: 100%;
+            margin-left: 0px;
+        }
+    }
+   
+
+    @media (min-width:401px) {
+        grid-template-columns: 200px 1fr;
+
+        summary {
+           display: none;
+        }
+
+        ::details-content {
+            content-visibility: visible;
+        }
+
+        details{
+            fieldset {
+                width: fit-content;
+            }
+        }
+        
+    }
+
+    @media (min-width:780px) {
+        grid-template-columns: 200px 200px 185px 185px;
+
+    }
+    
 }
 
 /* radio-buttons!! */

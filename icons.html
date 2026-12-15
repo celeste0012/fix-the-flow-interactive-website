@@ -63,36 +63,43 @@
                 </search>
             </form>
 
-            <Fieldset class="variant-filter">
-            <legend>Variant</legend>
-                <label class="label-filter">
-                    <input type="radio" name="variant" value="regular" id="variant_regular" checked>Regular</label>
-                <label class="label-filter">
-                    <input type="radio" name="variant" value="line" id="variant_line">Line</label>
-                <label class="label-filter">
-                    <input type="radio" name="variant" value="fill" id="variant_fill">Fill</label>
-                <label class="label-filter">
-                    <input type="radio" name="variant" value="diapositive" id="variant_diapositive">Diapositive</label>
-            </Fieldset>
+            <details>
+                <summary>Varianten</summary>
+                <Fieldset class="variant-filter">
+                
+                <legend>Variant</legend>
+                    <label class="label-filter">
+                        <input type="radio" name="variant" value="regular" id="variant_regular" checked>Regular</label>
+                    <label class="label-filter">
+                        <input type="radio" name="variant" value="line" id="variant_line">Line</label>
+                    <label class="label-filter">
+                        <input type="radio" name="variant" value="fill" id="variant_fill">Fill</label>
+                    <label class="label-filter">
+                        <input type="radio" name="variant" value="diapositive" id="variant_diapositive">Diapositive</label>
+                </Fieldset>
+            </details>
 
-            <fieldset class="filter">
-                <legend class="filter-legend">Thema</legend>
+            <details>
+                <summary>Thema's</summary>
+                <fieldset class="thema">
+                    <legend class="filter-legend">Thema</legend>
 
-                <label class="label-filter">
-                    <input type="checkbox" name="checkbox-1" value="afval" class="">
-                    Afval
-                </label>
+                    <label class="label-filter">
+                        <input type="checkbox" name="checkbox-1" value="afval" class="">
+                        Afval
+                    </label>
 
-                <label class="label-filter">
-                    <input type="checkbox" name="checkbox-2" value="papier" class="">
-                    Papier(en)
-                </label>
+                    <label class="label-filter">
+                        <input type="checkbox" name="checkbox-2" value="papier" class="">
+                        Papier(en)
+                    </label>
 
-                <label class="label-filter">
-                    <input type="checkbox" name="chekcbox-3" value="personage" class="">
-                    Personage(s)
-                </label>
-            </fieldset>
+                    <label class="label-filter">
+                        <input type="checkbox" name="chekcbox-3" value="personage" class="">
+                        Personage(s)
+                    </label>
+                </fieldset>
+            </details>
 
             <label> Icoonkleur:
                 <input type="color" value="#FFFFFF" class="icon-color">
