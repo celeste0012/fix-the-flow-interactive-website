@@ -99,6 +99,13 @@ h1 {
 
 .code {
     display: none;
+    white-space: pre-wrap;
+    word-break: break-all;
+    background-color: var(--accent);
+    color: white;
+    width: 80%;
+    border-radius: .5em;
+    padding: 5px;
 }
 
 .viewable {
