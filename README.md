@@ -18,8 +18,14 @@ Foto van homepagina:
 
 Je kan met deze website, de kleuren veranderen van de iconen zoals hieronder zichtbaar, en je kan de iconen downloaden en kopiëren.
 
-Link naar video met belangrijkste toevoeging qua user interaction:
+### UI interacties
+Link naar video met belangrijkste toevoeging qua user interactie:
 https://1drv.ms/v/c/42fad5dbf0d62bca/IQAa444p4OncRbbhF2Z0BtI-AWLJxbI3Ey4qkSb9NMTIHZ8?e=H5hjFe
+
+Wat er gebeurt in de video: iemand klikt op de kleur input, kiest een kleur en verandert de icoon/svg kleur. Vervolgens verandert ze de icoon/svg achtergrond ook.
+De kleur scherm en kleur input, om de kleuren te kiezen, is iets dat elke browser anders doet. Deze video is op Firefox desktop gemaakt.
+
+Andere toegevoegde interacties zijn: een manier om de icoon (op dit moment alleen aanmelden) te kunnen downloaden en kopiëren. Ook wordt nu onthouden welke variant je van te voren gekozen had op het scherm met alle iconen. Eerde interactie van de zoekbalk is er ook nog steeds.
 
 Link naar live link van Github:
 https://celeste0012.github.io/look-and-feel-corporate-identity/
