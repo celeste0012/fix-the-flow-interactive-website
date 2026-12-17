@@ -1,12 +1,12 @@
 // searchbar
 const searchInput = document.querySelector('.input-search');
-const items = document.querySelectorAll('.icons a img');
+const items = document.querySelectorAll('.icons a');
 
 if (searchInput) {
     searchInput.addEventListener('input', function() {
         const v = this.value.toLowerCase();
         items.forEach(function(item) {
-            if (item.alt.toLowerCase().includes(v)) {
+            if (item.textContent.toLowerCase().includes(v)) {
                 item.closest("li").hidden = false;
             } 
             else {
