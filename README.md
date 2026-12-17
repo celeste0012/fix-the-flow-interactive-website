@@ -23,11 +23,11 @@ Link naar video met belangrijkste toevoeging qua user interactie:
 https://1drv.ms/v/c/42fad5dbf0d62bca/IQAa444p4OncRbbhF2Z0BtI-AWLJxbI3Ey4qkSb9NMTIHZ8?e=H5hjFe
 
 Wat er gebeurt in de video: iemand klikt op de kleur input, kiest een kleur en verandert de icoon/svg kleur. Vervolgens verandert ze de icoon/svg achtergrond ook.
-De kleur scherm en kleur input, om de kleuren te kiezen, is iets dat elke browser anders doet. Deze video is op Firefox desktop gemaakt.
+De kleur scherm en kleur input, om de kleuren te kiezen, is iets dat elke browser anders doet. Deze video is op Firefox desktop gemaakt. Ik heb ervoor gekozen om zo te laten, omdat ik weet dat alles wat ik aanpas, niet op alle browsers mogelijk zou zijn. De tekst die ernaast staat is er natuurlijk voor de duidelijkheid.
 
-Andere toegevoegde interacties zijn: een manier om de icoon (op dit moment alleen aanmelden) te kunnen downloaden en kopiëren. Ook wordt nu onthouden welke variant je van te voren gekozen had op het scherm met alle iconen. Eerde interactie van de zoekbalk is er ook nog steeds.
+Andere toegevoegde interacties zijn: een manier om de icoon (op dit moment alleen aanmelden) te kunnen downloaden en kopiëren. Het design van downloaden en kopiëren is zo voor de duidelijkheid. Onder de knoppen staat de svg tekst, die is er zodat je 1. Kan zien dat je op een ander icoon zit en 2. Omdat je dan ook zo de svg kan kopiëren. Ook wordt nu onthouden welke variant je van te voren gekozen had op het scherm met alle iconen, zodat je niet op de detail pagina komt, denkt de line variant te hebben, en toch niet. Eerde interactie van de zoekbalk is er ook nog steeds.
 
-Link naar live link van Github:
+Link naar live link van GitHub:
 https://celeste0012.github.io/look-and-feel-corporate-identity/
 
 ## Kenmerken
